@@ -1,125 +1,117 @@
-# Nitesh Kumhar — Interactive 3D & Particle Portfolio
+<div align="center">
 
-An interactive, motion-driven portfolio built for **Nitesh Kumhar** — MCA (Data Science) student at **Alliance University, Bengaluru**, focused on **Computer Vision**, **Machine Learning**, **Autonomous AI Workflows**, and **Full-Stack Engineering**.
+# Nitesh Kumhar — Interactive 3D & AI Engineering Portfolio
+
+**MCA (Data Science) · Alliance University, Bengaluru · Computer Vision, ML & AI Workflow Automation**
+
+[Live Portfolio](https://niteshkumharportfolio.netlify.app) · [LinkedIn](https://linkedin.com/in/niteshkumhar14) · [Email](mailto:niteshkumhar898@gmail.com)
+
+</div>
 
 ---
 
-## Key Features
+## Visual Preview
 
-- **3D Particle Portrait Bust & Orbital Typography**
-  - Samples a real cutout portrait into thousands of true-color 3D micro-particles on HTML5 Canvas with a vortex-to-bust opening morph, cursor scatter wave, swirl/disperse modes, and curved 3D orbital typography (`NITESH KUMHAR` ⇄ `MCA DATA SCIENCE`).
-- **Scroll-Reactive WebGL 3D Sculpture Stage**
-  - Custom Three.js kinetic ribbon, prism core, wireframe lattice, and orbital architectural slabs that gradually reveal on scroll and unlock full `OrbitControls` exploration in **Orbit 3D Sculpture** focus mode.
-- **Day & Night Editorial Theme (`T` Shortcut)**
-  - Seamless switching between warm gallery **Day** mode and obsidian **Night** mode with synchronized WebGL scene lighting, particle rendering, and `localStorage` persistence.
-- **Interactive Proof Lab**
-  - **PCB-Sentry Optical Inspector:** Inspect YOLOv8 bounding detections (`Short`, `Open`, `Spur`, `Mousebite`, `Pin-hole`), toggle pipeline stages (`Raw Scan` → `OpenCV Aligned` → `YOLOv8 Annotated`), and tune a live confidence threshold slider.
-  - **n8n + Gemini Agent Gate:** Step through a simulated opportunity ingestion, Gemini synthesis, and human-in-the-loop Telegram approval workflow.
-- **Selected Work Index & Case Study Modals**
-  - Filterable engineering builds with deep-dive problem/architecture breakdowns and built-in **Resume PDF** viewer (`Nitesh Kumhar`).
-- **Netlify Forms Ready Contact System**
-  - Client-side validation, spam honeypot protection, local session backup, and preconfigured `portfolio-contact` form handling for zero-backend live submissions on Netlify.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Day Mode · 3D Particle Portrait &amp; Orbital Name</strong><br /><br />
+      <img src="docs/screenshots/hero-day.png" alt="Portfolio Hero in Day Mode featuring 3D particle portrait of Nitesh Kumhar" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Night Mode · Dynamic Role Orbit &amp; Theme Sync</strong><br /><br />
+      <img src="docs/screenshots/hero-night.png" alt="Portfolio Hero in Night Mode featuring MCA Data Science curved 3D typography" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Selected Work Index &amp; Gradual 3D Stage</strong><br /><br />
+      <img src="docs/screenshots/work-index.png" alt="Selected Work Index featuring PCB-Sentry AOI, LinkedIn AI Agent, and ColivSync" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Interactive Proof Lab · YOLOv8 Defect Inspector</strong><br /><br />
+      <img src="docs/screenshots/interactive-lab.png" alt="Interactive Proof Lab demonstrating YOLOv8 PCB defect detection and confidence slider" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Highlights & Interactive Architecture
+
+- **3D Particle Portrait & Orbital Typography:** Samples a real transparent portrait cutout into thousands of true-color 3D micro-particles on HTML5 Canvas with an opening vortex-to-bust morph, cursor scatter physics, `Vortex Swirl` / `Disperse` modes, and curved 3D orbital lettering (`NITESH KUMHAR` ⇄ `MCA DATA SCIENCE`).
+- **Scroll-Reactive Three.js Sculpture:** Built with Three.js (`OrbitControls`, `RoomEnvironment`, `RectAreaLightUniformsLib`), gradually fading into view on scroll without visual clutter and unlocking full 3D camera inspection in **Orbit 3D Sculpture** mode.
+- **Day & Night Gallery Modes (`T` Shortcut):** Instant theme switching across DOM tokens, canvas particle contrast, and 3D lighting rigs with `localStorage` persistence.
+- **Interactive Proof Lab:**
+  - **PCB-Sentry Optical Inspector:** Inspect YOLOv8 bounding detections (`Short`, `Open`, `Spur`, `Mousebite`, `Pin-hole`), toggle pipeline stages (`Raw Scan` → `OpenCV Aligned` → `YOLOv8 Annotated`), and adjust the live confidence threshold slider.
+  - **n8n + Gemini Agent Gate:** Step through an opportunity ingestion, Gemini synthesis, and Telegram human-approval workflow simulation.
+- **Netlify Forms Contact Integration:** Includes a static form blueprint (`index.html`), URL-encoded `POST` submission, honeypot spam protection, and local receipt persistence (`netlify.toml`).
 
 ---
 
 ## Featured Projects
 
-| # | Project | Category | Highlight | Stack |
-|---|---------|----------|-----------|-------|
+| # | Project | Category | Key Result | Tech Stack |
+|---|---------|----------|------------|------------|
 | 01 | **PCB-Sentry AOI** | Computer Vision | 98% accuracy across 1,500+ DeepPCB pairs | Python, YOLOv8, OpenCV, NumPy, Flask, SQLite |
-| 02 | **LinkedIn Autonomous AI Agent** | AI Automation | Dual n8n + Gemini workflows with Telegram gate | n8n, Docker, Gemini API, Telegram Bot, Gmail API |
-| 03 | **ColivSync Platform** | Full-Stack | Co-living bookings & automated expense splits | Node.js, Express.js, SQLite, JavaScript, Tailwind CSS |
-| 04 | **Plant Disease Detection** | Computer Vision | Multi-class CNN crop leaf classifier | Python, TensorFlow, Keras, CNN |
-| 05 | **AI Virtual Assistant** | AI Automation | Voice-controlled NLP command & API runner | Python, NLP, Speech Recognition, REST APIs |
+| 02 | **LinkedIn Autonomous AI Agent** | AI Automation | Dual n8n + Gemini pipelines with Telegram approval gate | n8n, Docker, Gemini API, Telegram Bot, Gmail API |
+| 03 | **ColivSync Platform** | Full-Stack | Co-living bookings & automated shared expense splits | Node.js, Express.js, SQLite, JavaScript, Tailwind CSS |
+| 04 | **Plant Disease Detection** | Computer Vision | Multi-class CNN leaf pathology classifier | Python, TensorFlow, Keras, CNN |
+| 05 | **AI Virtual Assistant** | AI Automation | Voice-controlled NLP intent & live API runner | Python, NLP, Speech Recognition, REST APIs |
 
 ---
 
 ## Tech Stack
 
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, Motion (`motion/react`), Lucide Icons
-- **3D & Graphics:** Three.js (`OrbitControls`, `RoomEnvironment`, `RectAreaLightUniformsLib`), Custom 2D/3D Canvas Particle Engine
-- **Testing & Quality:** Node built-in test runner (`tsx --test`), TypeScript strict typecheck (`tsc --noEmit`)
-- **Hosting & Forms:** Netlify (`netlify.toml` + Netlify Forms)
+- **3D & Graphics:** Three.js (`OrbitControls`, `RoomEnvironment`, `RectAreaLightUniformsLib`), Custom Canvas 3D Particle Engine
+- **Testing & Quality:** Node built-in test runner (`tsx --test`), strict TypeScript (`tsc --noEmit`)
+- **Deployment & Forms:** Netlify (`netlify.toml` + Netlify Forms)
 
 ---
 
-## Local Development
-
-### Prerequisites
-
-- Node.js 20+ and npm
-
-### Setup & Run
+## Local Setup & Verification
 
 ```bash
-# 1. Install dependencies
+# Install dependencies
 npm install
 
-# 2. Start the development server (http://localhost:3000)
+# Start development server (http://localhost:3000)
 npm run dev
-```
 
-### Build, Typecheck & Unit Tests
-
-```bash
-# Run decoupled unit tests (18 tests covering logic, portrait engine & form encoding)
+# Run unit tests (18 tests)
 npx --yes tsx --test src/utils/portfolioLogic.test.ts
 
 # Typecheck
 npm run lint
 
-# Production build (outputs to dist/)
+# Build production bundle (dist/)
 npm run build
 ```
 
 ---
 
-## Deploying to Netlify (with Live Contact Form)
+## Deploy Live on Netlify
 
-This repository includes `netlify.toml` and static form detection in `index.html` out of the box:
-
-1. Push this project to a GitHub repository.
-2. In **Netlify**, select **Add new site → Import an existing project → GitHub** and choose your repository.
-3. Keep the detected build settings from `netlify.toml`:
-   - **Build command:** `npm run build`
-   - **Publish directory:** `dist`
-4. After the first deploy, open **Forms → Enable form detection** in your Netlify dashboard (and trigger one redeploy if prompted) so `portfolio-contact` becomes active.
-5. Under **Site configuration → Notifications → Form submission notifications**, add an email notification to receive inquiries directly in your inbox.
+1. Push this repository (including `docs/screenshots/`, `netlify.toml`, and `index.html`) to GitHub.
+2. On **app.netlify.com**, click **Add new site → Import an existing project → GitHub** and select this repository.
+3. Netlify reads `netlify.toml` (`npm run build` → `dist/`) and deploys automatically.
+4. Open **Forms → Enable form detection** in Netlify (and trigger one redeploy if prompted) so `portfolio-contact` activates, then add an email alert to `niteshkumhar898@gmail.com`.
 
 ---
 
-## Project Structure
+## Showcase on Your GitHub Profile (`<username>/<username>`)
 
-```text
-├── index.html                        # HTML shell, SEO tags & Netlify Forms blueprint
-├── netlify.toml                      # Build command, publish directory & SPA redirects
-├── public/assets/aistudio/           # Cutout portrait image & downloadable resume PDF
-└── src/
-    ├── App.tsx                       # Main portfolio layout, sections & contact form
-    ├── components/
-    │   ├── InteractivePortrait.tsx   # Canvas 3D particle portrait & curved orbital text
-    │   ├── SpatialStage.tsx          # Scroll-reactive Three.js background stage
-    │   ├── InteractiveLab.tsx        # YOLOv8 PCB & n8n/Gemini interactive demos
-    │   ├── KineticProjectIndex.tsx   # Filterable project showcase with 3D tilt cards
-    │   ├── StageControlDock.tsx      # 3D formation & focus-mode controls
-    │   ├── CaseStudyModal.tsx        # Detailed project architecture modal
-    │   ├── ResumeModal.tsx           # Embedded Resume PDF preview & download modal
-    │   └── Navbar.tsx                # Top navigation & Day/Night theme toggle
-    ├── three/
-    │   └── buildKineticSculpture.ts  # Three.js sculpture geometry & material setup
-    ├── data/
-    │   └── portfolioData.ts          # Profile, projects, skills, education & metrics
-    └── utils/
-        ├── particlePortraitEngine.ts # Cutout sampling, 3D projection & orbit state math
-        ├── portfolioLogic.ts         # Filters, validation, scroll visibility & form encoder
-        └── portfolioLogic.test.ts    # Unit test suite
-```
+GitHub displays a special **Profile README** at the very top of your GitHub profile page when you create a public repository whose name matches your exact GitHub username (for example, `niteshkumhar14/niteshkumhar14`) with a `README.md` file:
+
+1. Create a public repo named `<your-github-username>` and initialize it with a `README.md`.
+2. Add your intro, live Netlify link, and embed your portfolio screenshots directly using the raw URLs from this portfolio repo (or copy `docs/screenshots/hero-day.png` into that profile repo).
+3. Pin this portfolio repository under **Customize your pins** and set **About → Website** to your live Netlify URL.
 
 ---
 
 ## Contact
 
-- **Name:** Nitesh Kumhar
-- **Location:** Bengaluru, Karnataka, India
 - **Email:** [niteshkumhar898@gmail.com](mailto:niteshkumhar898@gmail.com)
 - **LinkedIn:** [linkedin.com/in/niteshkumhar14](https://linkedin.com/in/niteshkumhar14)
+- **Location:** Bengaluru, Karnataka, India
