@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root,
+:root[data-theme='day'] {
+  --bg-paper: #f3f1ec;
+  --bg-surface: #eae7df;
+  --bg-elevated: #e4e0d6;
+  --bg-inverse: #111113;
+  --text-ink: #111113;
+  --text-body: #3f3f46;
+  --text-muted: #52525b;
+  --text-inverse: #f3f1ec;
+  --border-subtle: rgba(17, 17, 19, 0.14);
+  --border-strong: rgba(17, 17, 19, 0.28);
+  --accent: #e63b19;
+  color-scheme: light;
+}
+
+:root[data-theme='night'] {
+  --bg-paper: #0c0c0e;
+  --bg-surface: #16161a;
+  --bg-elevated: #1e1e24;
+  --bg-inverse: #f3f1ec;
+  --text-ink: #f3f1ec;
+  --text-body: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-inverse: #111113;
+  --border-subtle: rgba(243, 241, 236, 0.14);
+  --border-strong: rgba(243, 241, 236, 0.28);
+  --accent: #ff4f2b;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    overflow-x: clip;
+    background-color: var(--bg-paper);
+    color: var(--text-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--bg-paper);
+    color: var(--text-ink);
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Perspective wrapper for tactile 3D card and portrait tilt */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
